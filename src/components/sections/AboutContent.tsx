@@ -4,7 +4,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import { profile } from "@/data/profile";
 
-const SKILLS = ["Laravel", "React", "Next.js", "TypeScript", "MySQL"] as const;
+const SKILLS = ["Laravel", "React", "Vue.js", "PHP", "MySQL"] as const;
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as const;
 const VIEWPORT = { once: true, margin: "-80px" } as const;
 

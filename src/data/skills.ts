@@ -12,7 +12,7 @@ export const skills: readonly SkillCategory[] = [
       },
       { name: "TypeScript", level: 4, tags: ["Type Safety"] },
       { name: "Tailwind CSS", level: 4, tags: ["Design System"] },
-      { name: "Vue.Js", level: 3, tags: ["."] },
+      { name: "Vue.js", level: 3, tags: ["."] },
       { name: "Bootstrap", level: 3, tags: ["."] },
     ],
   },

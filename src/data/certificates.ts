@@ -14,7 +14,7 @@ export type Certificate = Readonly<{
 export const certificates: readonly Certificate[] = [
   {
     id: 1,
-    title: "Sertifikat `1",
+    title: "Workshop",
     issuer: "Dicoding Indonesia",
     date: "2024-11-15",
     description:
@@ -27,7 +27,7 @@ export const certificates: readonly Certificate[] = [
   },
   {
     id: 2,
-    title: "Advanced TypeScript & React",
+    title: "Peserta LKS",
     issuer: "Udemy",
     date: "2024-10-20",
     description:
@@ -40,7 +40,7 @@ export const certificates: readonly Certificate[] = [
   },
   {
     id: 3,
-    title: "Laravel Professional",
+    title: "Juara 1 Kategori Swasta",
     issuer: "Coding Studio",
     date: "2024-09-10",
     description:
@@ -51,7 +51,7 @@ export const certificates: readonly Certificate[] = [
   },
   {
     id: 4,
-    title: "Database Design & Management",
+    title: "Webinar",
     issuer: "Oracle Academy",
     date: "2024-08-05",
     description:
@@ -62,7 +62,7 @@ export const certificates: readonly Certificate[] = [
   },
   {
     id: 5,
-    title: "UI/UX Design Principles",
+    title: "Workshop",
     issuer: "Google",
     date: "2024-07-18",
     description: "Prinsip desain antarmuka, riset pengguna, dan prototyping.",
@@ -72,7 +72,7 @@ export const certificates: readonly Certificate[] = [
   },
   {
     id: 6,
-    title: "API Development & Integration",
+    title: "Organisasi",
     issuer: "Postman",
     date: "2024-06-22",
     description:
@@ -84,7 +84,7 @@ export const certificates: readonly Certificate[] = [
   
   {
     id: 7,
-    title: "API Development & Integration",
+    title: "Ujian Jaringan",
     issuer: "Postman",
     date: "2024-06-22",
     description:
@@ -96,7 +96,7 @@ export const certificates: readonly Certificate[] = [
 
   {
     id: 8,
-    title: "API Development & Integration",
+    title: "TOEFL",
     issuer: "Postman",
     date: "2024-06-22",
     description:
