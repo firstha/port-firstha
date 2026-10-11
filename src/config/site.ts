@@ -4,7 +4,7 @@ import type { Profile } from "@/domain/types";
 export const site = {
   name: "Firstha Noventia",
   description:
-    "Portfolio pribadi Full Stack Web Developer. Membangun aplikasi web menggunakan Laravel, React, Next.js, TypeScript, MySQL, dan Tailwind CSS.",
+    "Membangun aplikasi web menggunakan Laravel, React, Next.js, TypeScript, MySQL, dan Tailwind CSS.",
 
   url: "https://firsthanoven.com",
 
@@ -16,7 +16,8 @@ export const site = {
   keywords: [
     "Firstha Noventia",
     "portfolio",
-    "full stack developer",
+    "developer",
+    "junior programmer",
     "laravel",
     "react",
     "next.js",

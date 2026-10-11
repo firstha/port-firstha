@@ -12,15 +12,17 @@ export const skills: readonly SkillCategory[] = [
       },
       { name: "TypeScript", level: 4, tags: ["Type Safety"] },
       { name: "Tailwind CSS", level: 4, tags: ["Design System"] },
-      { name: "Shadcn UI", level: 3, tags: ["Radix", "Reusable UI"] },
-      { name: "Framer Motion", level: 3, tags: ["Animations"] },
+      { name: "Vue.Js", level: 3, tags: ["."] },
+      { name: "Bootstrap", level: 3, tags: ["."] },
     ],
   },
   {
     title: "Backend",
     skills: [
-      { name: "Laravel", level: 4, tags: ["MVC", "REST API"] },
+      { name: "Laravel", level: 4, tags: ["MVC", "."] },
       { name: "PHP", level: 4, tags: ["OOP"] },
+      { name: "REST API", level: 4, tags: ["CRUD"] },
+      { name: "JSON", level: 4, tags: ["Data Exchange"] },
       {
         name: "Authentication & Authorization",
         level: 3,
@@ -32,7 +34,6 @@ export const skills: readonly SkillCategory[] = [
     title: "Database",
     skills: [
       { name: "MySQL", level: 4, tags: ["Relational", "Indexing"] },
-      { name: "SQL Querying", level: 4, tags: ["Joins", "Transactions"] },
     ],
   },
   {
@@ -41,7 +42,6 @@ export const skills: readonly SkillCategory[] = [
       { name: "Git & GitHub", level: 4, tags: ["Version Control"] },
       { name: "VS Code", level: 5, tags: ["Productivity"] },
       { name: "Postman", level: 3, tags: ["API Testing"] },
-      { name: "Figma", level: 3, tags: ["UI Reference"] },
     ],
   },
 ];

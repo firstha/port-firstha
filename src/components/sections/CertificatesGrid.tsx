@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { certificates, type Certificate } from "@/data/certificates";
 import {
@@ -12,7 +13,6 @@ import {
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const VIEWPORT = { once: true, margin: "-80px" } as const;
 const EASE_OUT_EXPO = [0.22, 1, 0.36, 1] as const;
 const ITEMS_PER_PAGE = 6;
 
@@ -69,26 +69,33 @@ export function CertificatesGrid() {
                 delay: idx * 0.06,
                 ease: EASE_OUT_EXPO,
               }}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 shadow-sm hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-xl hover:shadow-blue-100/50 dark:hover:shadow-blue-950/50 transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+              className="group relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm hover:border-blue-300 dark:hover:border-blue-700 hover:shadow-xl hover:shadow-blue-100/50 dark:hover:shadow-blue-950/50 transition-all duration-300 hover:-translate-y-1 cursor-pointer"
               aria-label={`Preview sertifikat ${cert.title}`}
             >
-              <div className="absolute inset-0 pointer-events-none">
-                <iframe
-                  src={`${cert.pdfPath}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
-                  className="w-full h-full border-0"
-                  title={`Preview ${cert.title}`}
-                  loading="lazy"
-                />
-              </div>
+              {/* Thumbnail image — tampil di semua device */}
+              <Image
+                src={cert.thumbnailPath}
+                alt={`Thumbnail sertifikat ${cert.title}`}
+                fill
+                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
 
+              {/* Overlay hover */}
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/0 via-slate-900/0 to-slate-900/0 group-hover:from-slate-900/40 group-hover:to-slate-900/10 transition-all duration-300 pointer-events-none" />
 
+              {/* Zoom icon */}
               <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
                 <div className="p-3 rounded-full bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm shadow-lg shadow-blue-500/25">
-                  <ZoomIn size={22} className="text-blue-600 dark:text-blue-400" />
+                  <ZoomIn
+                    size={22}
+                    className="text-blue-600 dark:text-blue-400"
+                  />
                 </div>
               </div>
 
+              {/* Ring hover */}
               <div
                 aria-hidden
                 className="absolute inset-0 rounded-2xl ring-2 ring-transparent group-hover:ring-blue-300/50 dark:group-hover:ring-blue-700/50 transition-all duration-300 pointer-events-none"
@@ -112,6 +119,7 @@ export function CertificatesGrid() {
         />
       )}
 
+      {/* Modal Preview */}
       <AnimatePresence>
         {selectedCert && (
           <motion.div
@@ -130,10 +138,11 @@ export function CertificatesGrid() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 20 }}
               transition={{ duration: 0.3, ease: EASE_OUT_EXPO }}
-              className="relative w-full max-w-5xl h-[90vh] rounded-2xl bg-white dark:bg-slate-900 shadow-2xl overflow-hidden flex flex-col"
+              className="relative w-full max-w-4xl max-h-[90vh] rounded-2xl bg-white dark:bg-slate-900 shadow-2xl overflow-hidden flex flex-col"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+              {/* Header modal */}
+              <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex-shrink-0">
                 <span className="text-sm font-medium text-slate-600 dark:text-slate-300 truncate pr-4">
                   {selectedCert.title}
                 </span>
@@ -158,11 +167,15 @@ export function CertificatesGrid() {
                 </div>
               </div>
 
-              <div className="flex-1 bg-slate-100 dark:bg-slate-950 overflow-hidden">
-                <iframe
-                  src={`${selectedCert.pdfPath}#toolbar=1&navpanes=0`}
-                  className="w-full h-full"
-                  title={`Sertifikat ${selectedCert.title}`}
+              {/* Body: gambar besar */}
+              <div className="flex-1 bg-slate-100 dark:bg-slate-950 overflow-auto p-4 flex items-start justify-center">
+                <Image
+                  src={selectedCert.thumbnailPath}
+                  alt={`Sertifikat ${selectedCert.title}`}
+                  width={1200}
+                  height={900}
+                  className="w-full h-auto max-w-3xl rounded-lg shadow-lg"
+                  priority
                 />
               </div>
             </motion.div>

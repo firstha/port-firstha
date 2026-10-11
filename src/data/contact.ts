@@ -1,9 +1,9 @@
 import type { Contact } from "@/domain/types";
 
 export const contact: Contact = {
-  email: "hello@firsthanoven.com",
-  phone: "+62 812-3456-7890",
-  location: "Indonesia",
+  email: "fristhanoven@gmail.com",
+  phone: "+62 851-9124-4830",
+  location: "Yogyakarta",
   cta: {
     title: "Siap bekerja sama?",
     description:

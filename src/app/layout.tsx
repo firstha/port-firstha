@@ -18,11 +18,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Firstha Noventia — Full Stack Web Developer",
+    default: "Firstha Noventia — Junior Programmer",
     template: "%s | Firstha Noventia",
   },
   description:
-    "Portfolio Full Stack Web Developer. Membangun aplikasi web dengan Laravel, React, Next.js, TypeScript, dan MySQL.",
+    " Membangun aplikasi web dengan Laravel, React, Next.js, TypeScript, dan MySQL.",
 };
 
 export default function RootLayout({

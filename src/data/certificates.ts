@@ -6,6 +6,7 @@ export type Certificate = Readonly<{
   date: string;
   description?: string;
   pdfPath: string;
+  thumbnailPath: string; 
   credentialId?: string;
   featured?: boolean;
 }>;
@@ -13,12 +14,14 @@ export type Certificate = Readonly<{
 export const certificates: readonly Certificate[] = [
   {
     id: 1,
-    title: "Full Stack Web Development",
+    title: "Sertifikat `1",
     issuer: "Dicoding Indonesia",
     date: "2024-11-15",
     description:
       "Sertifikasi pengembangan web full stack mencakup frontend, backend, dan deployment.",
     pdfPath: "/sertif/sertif1.pdf",
+    
+    thumbnailPath: "/sertif/thumbnails/sertif1.jpg",
     credentialId: "DIC-2024-001",
     featured: true,
   },
@@ -30,6 +33,8 @@ export const certificates: readonly Certificate[] = [
     description:
       "Pendalaman TypeScript lanjutan dan pola React modern untuk aplikasi skala besar.",
     pdfPath: "/sertif/sertif2.pdf",
+    
+    thumbnailPath: "/sertif/thumbnails/sertif2.jpg",
     credentialId: "UDM-2024-002",
     featured: true,
   },
@@ -41,6 +46,7 @@ export const certificates: readonly Certificate[] = [
     description:
       "Penguasaan Laravel untuk membangun REST API dan aplikasi enterprise.",
     pdfPath: "/sertif/sertif8.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif8.jpg",
     credentialId: "CDS-2024-003",
   },
   {
@@ -51,6 +57,7 @@ export const certificates: readonly Certificate[] = [
     description:
       "Perancangan database relasional, normalisasi, dan optimasi query.",
     pdfPath: "/sertif/sertif4.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif4.jpg",
     credentialId: "ORA-2024-004",
   },
   {
@@ -60,6 +67,7 @@ export const certificates: readonly Certificate[] = [
     date: "2024-07-18",
     description: "Prinsip desain antarmuka, riset pengguna, dan prototyping.",
     pdfPath: "/sertif/sertif3.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif3.jpg",
     credentialId: "GOO-2024-005",
   },
   {
@@ -70,6 +78,7 @@ export const certificates: readonly Certificate[] = [
     description:
       "Pengembangan, pengujian, dan integrasi API modern dengan standar industri.",
     pdfPath: "/sertif/sertif7.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif7.jpg",
     credentialId: "PST-2024-006",
   },
   
@@ -81,6 +90,7 @@ export const certificates: readonly Certificate[] = [
     description:
       "Pengembangan, pengujian, dan integrasi API modern dengan standar industri.",
     pdfPath: "/sertif/sertif5.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif5.jpg",
     credentialId: "PST-2024-006",
   },
 
@@ -92,6 +102,7 @@ export const certificates: readonly Certificate[] = [
     description:
       "Pengembangan, pengujian, dan integrasi API modern dengan standar industri.",
     pdfPath: "/sertif/sertif6.pdf",
+    thumbnailPath: "/sertif/thumbnails/sertif6.jpg",
     credentialId: "PST-2024-006",
   },
 ] as const;
