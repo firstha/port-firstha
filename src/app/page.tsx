@@ -44,7 +44,7 @@ export default function HomePage() {
             transition={{ duration: 0.7, delay: 0.1, ease: EASE_OUT_EXPO }}
             className="text-5xl md:text-7xl font-bold mt-6 text-slate-900 dark:text-slate-100 tracking-tight leading-[1.05]"
           >
-            Hi, I&apos;m{" "}
+            Helloww <br /> I&apos;m{" "}
             <span className="bg-gradient-to-r from-blue-700 via-blue-500 to-sky-500 dark:from-blue-400 dark:via-blue-300 dark:to-sky-400 bg-clip-text text-transparent">
               {profile.name}
             </span>
@@ -60,15 +60,7 @@ export default function HomePage() {
             {profile.tagline}
           </motion.p>
 
-          {/* Deskripsi */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.3, ease: EASE_OUT_EXPO }}
-            className="mt-4 text-slate-500 dark:text-slate-400 max-w-xl mx-auto leading-relaxed"
-          >
-            {profile.about.description}
-          </motion.p>
+          
 
           {/* CTA */}
           <motion.div

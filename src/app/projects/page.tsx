@@ -2,7 +2,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { ProjectsGrid } from "@/components/sections/ProjectsGrid";
 
 export const metadata = {
-  title: "Project",
+  title: "Projects",
   description:
     "Kumpulan proyek Firstha Noventia Sari dari pembelajaran, pengalaman pengembangan aplikasi, dan eksplorasi teknologi.",
 };
