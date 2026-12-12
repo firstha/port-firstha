@@ -4,7 +4,7 @@ export const profile: Profile = {
   name: "Firstha Noventia Sari",
   role: "Informatics Student | Junior Programmer",
   about: {
-    headline: "Mahasiswa Informatika yang tertarik pada pengembangan aplikasi dan teknologi",
+    headline: "Keep learning, keep creating",
     description:
       "Saya adalah mahasiswa Informatika dengan latar belakang Rekayasa Perangkat Lunak (RPL) yang memiliki minat pada pengembangan aplikasi dan teknologi. Saya memiliki pengalaman praktik kerja lapangan sebagai Junior Programmer dan Web Developer Intern, serta pernah mengikuti LKS DIY bidang Web Technologies. Saat ini, saya terus belajar, mengembangkan keterampilan pemrograman, dan memperluas pengetahuan di bidang teknologi melalui perkuliahan maupun proyek.",
   },

@@ -15,7 +15,7 @@ export default function AboutPage() {
         <PageHeader
           eyebrow="About"
           title="Kenalan lebih dekat, yuks!"
-          description="Perjalanan saya dari Rekayasa Perangkat Lunak hingga menjadi mahasiswa Informatika yang terus belajar dan berkembang di bidang teknologi."
+          description="Mengenal dunia teknologi melalui pemrograman, dan terus bertumbuh lewat pengalaman, proses belajar, serta karya."
         />
         <AboutContent />
       </section>
