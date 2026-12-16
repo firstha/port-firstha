@@ -18,8 +18,7 @@ export const projects: readonly Project[] = [
     title: "Sistem Aspirasi Sekolah",
     description:
       "Pelaporan dan pengelolaan pengaduan fasilitas sekolah.",
-    status: "active",
-    href: "https://aspirasi.vercel.app/",
+    status: "Archived",
     repoHref: "https://github.com/firstha/SistemAspirasi-Native",
     tech: ["PHP", "MySQL", "CSS", "Javascript", "Bootstrap" ],
      cover: {
