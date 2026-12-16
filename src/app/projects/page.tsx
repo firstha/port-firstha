@@ -14,7 +14,7 @@ export default function ProjectsPage() {
         <PageHeader
           eyebrow="Project"
           title="Proyek yang pernah saya kerjakan"
-          description="Kumpulan proyek yang saya kerjakan selama belajar Rekayasa Perangkat Lunak, mengikuti kompetisi, dan mengembangkan keterampilan sebagai mahasiswa Informatika."
+          description="Kumpulan proyek yang saya kerjakan selama belajar."
         />
         <ProjectsGrid />
       </section>
