@@ -23,7 +23,7 @@ export const projects: readonly Project[] = [
     repoHref: "https://github.com/firstha/SistemAspirasi-Native",
     tech: ["PHP", "MySQL", "CSS", "Javascript", "Bootstrap" ],
      cover: {
-      src: "/project/project2.jpeg",
+      src: "/project/project2.png",
       alt: "Sistem Aspirasi Sekolah",
     },
   },
